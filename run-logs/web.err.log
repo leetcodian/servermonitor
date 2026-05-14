@@ -1,0 +1,9 @@
+=http://localhost:5000 : The term '=http://localhost:5000' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct 
+and try again.
+At line:1 char:1
++ ='http://localhost:5000'; & 'D:\OneDrive - Miebach\Desktop\TRMNL\TRMN ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=http://localhost:5000:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 

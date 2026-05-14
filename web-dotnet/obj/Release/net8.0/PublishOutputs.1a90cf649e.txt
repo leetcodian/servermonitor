@@ -1,0 +1,6 @@
+C:\temp\servermonitor-deploy-webfix\web\ServerMonitor.Web.exe
+C:\temp\servermonitor-deploy-webfix\web\appsettings.json
+C:\temp\servermonitor-deploy-webfix\web\ServerMonitor.Web.dll
+C:\temp\servermonitor-deploy-webfix\web\ServerMonitor.Web.deps.json
+C:\temp\servermonitor-deploy-webfix\web\ServerMonitor.Web.runtimeconfig.json
+C:\temp\servermonitor-deploy-webfix\web\ServerMonitor.Web.pdb

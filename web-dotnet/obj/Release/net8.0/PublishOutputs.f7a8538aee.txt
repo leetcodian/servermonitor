@@ -1,0 +1,8 @@
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\ServerMonitor.Web.exe
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\web.config
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\appsettings.Development.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\appsettings.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\ServerMonitor.Web.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\ServerMonitor.Web.deps.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\ServerMonitor.Web.runtimeconfig.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\web\ServerMonitor.Web.pdb

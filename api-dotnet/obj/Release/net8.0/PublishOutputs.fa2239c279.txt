@@ -1,0 +1,15 @@
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\ServerMonitor.Api.exe
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\publish\web.config
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\appsettings.Development.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\appsettings.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\publish\appsettings.Development.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\publish\appsettings.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\publish\ServerMonitor.Api.deps.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\publish\ServerMonitor.Api.runtimeconfig.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\publish\ServerMonitor.Api.staticwebassets.endpoints.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\ServerMonitor.Api.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\ServerMonitor.Api.deps.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\ServerMonitor.Api.runtimeconfig.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\ServerMonitor.Api.pdb
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\Dapper.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\api-dotnet\bin\Release\net8.0\publish\Npgsql.dll

@@ -1,0 +1,200 @@
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\publish\worker\
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Database initialized. serverId=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 1 stored. Alerts: 2
+collector cycle 1 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 2 stored. Alerts: 2
+collector cycle 2 stored. alerts=2
+collector cycle 3 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 3 stored. Alerts: 2
+collector cycle 4 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 4 stored. Alerts: 2
+collector cycle 5 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 5 stored. Alerts: 2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 6 stored. Alerts: 2
+collector cycle 6 stored. alerts=2
+collector cycle 7 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 7 stored. Alerts: 2
+collector cycle 8 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 8 stored. Alerts: 2
+collector cycle 9 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 9 stored. Alerts: 2
+collector cycle 10 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 10 stored. Alerts: 2
+collector cycle 11 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 11 stored. Alerts: 2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 12 stored. Alerts: 1
+collector cycle 12 stored. alerts=1
+collector cycle 13 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 13 stored. Alerts: 1
+collector cycle 14 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 14 stored. Alerts: 1
+collector cycle 15 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 15 stored. Alerts: 2
+collector cycle 16 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 16 stored. Alerts: 1
+collector cycle 17 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 17 stored. Alerts: 2
+collector cycle 18 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 18 stored. Alerts: 2
+collector cycle 19 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 19 stored. Alerts: 2
+collector cycle 20 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 20 stored. Alerts: 2
+collector cycle 21 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 21 stored. Alerts: 2
+collector cycle 22 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 22 stored. Alerts: 2
+collector cycle 23 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 23 stored. Alerts: 1
+collector cycle 24 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 24 stored. Alerts: 1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 25 stored. Alerts: 1
+collector cycle 25 stored. alerts=1
+collector cycle 26 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 26 stored. Alerts: 2
+collector cycle 27 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 27 stored. Alerts: 1
+collector cycle 28 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 28 stored. Alerts: 2
+collector cycle 29 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 29 stored. Alerts: 2
+collector cycle 30 stored. alerts=5
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 30 stored. Alerts: 5
+collector cycle 31 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 31 stored. Alerts: 2
+collector cycle 32 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 32 stored. Alerts: 2
+collector cycle 33 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 33 stored. Alerts: 2
+collector cycle 34 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 34 stored. Alerts: 2
+collector cycle 35 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 35 stored. Alerts: 1
+collector cycle 36 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 36 stored. Alerts: 2
+collector cycle 37 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 37 stored. Alerts: 2
+collector cycle 38 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 38 stored. Alerts: 1
+collector cycle 39 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 39 stored. Alerts: 2
+collector cycle 40 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 40 stored. Alerts: 2
+collector cycle 41 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 41 stored. Alerts: 1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 42 stored. Alerts: 1
+collector cycle 42 stored. alerts=1
+collector cycle 43 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 43 stored. Alerts: 2
+collector cycle 44 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 44 stored. Alerts: 2
+collector cycle 45 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 45 stored. Alerts: 2
+collector cycle 46 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 46 stored. Alerts: 2
+collector cycle 47 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 47 stored. Alerts: 1
+collector cycle 48 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 48 stored. Alerts: 1
+collector cycle 49 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 49 stored. Alerts: 1
+collector cycle 50 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 50 stored. Alerts: 2
+collector cycle 51 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 51 stored. Alerts: 2
+collector cycle 52 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 52 stored. Alerts: 2
+collector cycle 53 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 53 stored. Alerts: 2
+collector cycle 54 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 54 stored. Alerts: 1
+collector cycle 55 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 55 stored. Alerts: 2
+collector cycle 56 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 56 stored. Alerts: 2
+collector cycle 57 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 57 stored. Alerts: 2
+collector cycle 58 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 58 stored. Alerts: 2
+collector cycle 59 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 59 stored. Alerts: 2
+collector cycle 60 stored. alerts=3
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 60 stored. Alerts: 3
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 61 stored. Alerts: 1
+collector cycle 61 stored. alerts=1
+collector cycle 62 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 62 stored. Alerts: 1
+collector cycle 63 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 63 stored. Alerts: 1
+collector cycle 64 stored. alerts=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 64 stored. Alerts: 1

@@ -1,0 +1,228 @@
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\appsettings.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.exe
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.deps.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.runtimeconfig.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.pdb
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Dapper.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Npgsql.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.ServiceProcess.ServiceController.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.csproj.AssemblyReference.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.AssemblyInfoInputs.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.AssemblyInfo.cs
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.csproj.CoreCompileInputs.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMo.66B74D9E.Up2Date
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\refint\ServerMonitor.Worker.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.pdb
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.genruntimeconfig.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ref\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\appsettings.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.exe
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.deps.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.runtimeconfig.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.pdb
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Dapper.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.ServiceProcess.ServiceController.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.csproj.AssemblyReference.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.AssemblyInfoInputs.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.AssemblyInfo.cs
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.csproj.CoreCompileInputs.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMo.66B74D9E.Up2Date
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\refint\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.pdb
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.genruntimeconfig.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\obj\Debug\net8.0\ref\ServerMonitor.Worker.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\publish\appsettings.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\publish\ServerMonitor.Worker.deps.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\publish\ServerMonitor.Worker.runtimeconfig.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Azure.Core.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Azure.Identity.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.Memory.Data.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.Runtime.Caching.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\appsettings.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\database\schema-sqlserver.sql
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.exe
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.deps.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.runtimeconfig.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ServerMonitor.Worker.pdb
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Azure.Core.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Azure.Identity.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Dapper.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.Memory.Data.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\System.ServiceProcess.ServiceController.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.csproj.AssemblyReference.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.AssemblyInfoInputs.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.AssemblyInfo.cs
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.csproj.CoreCompileInputs.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMo.66B74D9E.Up2Date
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\refint\ServerMonitor.Worker.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.pdb
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ServerMonitor.Worker.genruntimeconfig.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\collector-dotnet\obj\Debug\net8.0\ref\ServerMonitor.Worker.dll

@@ -1,0 +1,32 @@
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\collector-dotnet
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Database initialized. serverId=1
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 1 stored. Alerts: 2
+collector cycle 1 stored. alerts=2
+collector cycle 2 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 2 stored. Alerts: 2
+collector cycle 3 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 3 stored. Alerts: 2
+collector cycle 4 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 4 stored. Alerts: 2
+collector cycle 5 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 5 stored. Alerts: 2
+collector cycle 6 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 6 stored. Alerts: 2
+collector cycle 7 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 7 stored. Alerts: 2
+collector cycle 8 stored. alerts=2
+info: ServerMonitor.Worker.Services.CollectorWorker[0]
+      Collector cycle 8 stored. Alerts: 2

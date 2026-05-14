@@ -1,0 +1,202 @@
+@model DashboardPageViewModel
+
+<main class="page-shell" data-server-name="@Model.ServerName" data-api-base-url="@Model.ApiBaseUrl">
+    <header class="topbar">
+        <div class="topbar-title">
+            <p class="eyebrow">Miebach Operations Intelligence</p>
+            <h1>Miebach Server Monitoring</h1>
+            <div class="server-identity">
+                <p class="server-name" id="headerMachineName">Loading machine...</p>
+                <div class="server-meta-row">
+                    <span class="server-meta-chip" id="headerServerLabel">Loading platform...</span>
+                </div>
+            </div>
+        </div>
+        <div class="topbar-actions">
+            <div class="header-chip-stack">
+                <span class="state-pill state-info" id="headerState">Syncing</span>
+                <span class="title-chip" id="lastSample">Last Sample: -</span>
+                <span class="title-chip" id="refreshRate">Auto refresh: 10s</span>
+            </div>
+            <img class="brand-logo" src="https://media.glassdoor.com/sqls/219636/miebach-consulting-squareLogo-1706848830377.png" alt="Miebach logo" />
+        </div>
+    </header>
+
+    <section class="panel workspace-panel">
+        <div class="workspace-heading">
+            <div class="overview-copy">
+                <div class="overview-kicker">Live control panel</div>
+                <h2>Operations Overview</h2>
+                <p class="metric-subtitle overview-subtitle">Real-time infrastructure health, activity, and storage view for the active machine.</p>
+                <p class="metric-subtitle overview-filter" id="filterLabel">Filter: Latest data</p>
+            </div>
+            <div class="control-stack control-surface">
+                <div class="control-row control-row-primary">
+                    <label class="select-label" for="period-select">Range</label>
+                    <select id="period-select" class="period-select">
+                        <option value="daily">daily</option>
+                        <option value="weekly">weekly</option>
+                        <option value="monthly" selected>monthly</option>
+                    </select>
+                    <button type="button" class="period-button" id="liveButton">Live</button>
+                    <span class="realtime-chip" id="chartsLabel">Charts: Monthly</span>
+                </div>
+                <div class="date-filter control-row-secondary">
+                    <label class="date-filter-field">
+                        <span>From</span>
+                        <input type="date" id="fromDate" />
+                    </label>
+                    <label class="date-filter-field">
+                        <span>To</span>
+                        <input type="date" id="toDate" />
+                    </label>
+                    <button type="button" class="period-button active" id="applyFilter">Apply</button>
+                    <button type="button" class="period-button" id="clearFilter">Clear</button>
+                </div>
+                <div class="export-actions">
+                    <span class="select-label">Export</span>
+                    <button type="button" class="period-button export-button" id="exportPdfButton">PDF</button>
+                    <button type="button" class="period-button export-button" id="exportWordButton">Word</button>
+                    <button type="button" class="period-button export-button" id="exportExcelButton">Excel</button>
+                </div>
+                <p class="filter-error" id="rangeError"></p>
+                <p class="filter-error" id="fetchError"></p>
+                <p class="filter-error" id="exportError"></p>
+            </div>
+        </div>
+
+        <section class="server-info-grid">
+            <article class="status-card server-info-card">
+                <div class="server-info-header">
+                    <p class="status-label">Server Info</p>
+                    <p class="server-info-caption">Detected machine profile and runtime identity</p>
+                </div>
+                <div class="server-info-horizontal" id="serverInfoGrid"></div>
+            </article>
+        </section>
+
+        <section class="status-grid" id="statusGrid"></section>
+
+        <section class="metric-grid">
+            <section class="metric-card"><p class="metric-title">CPU Current (Last Sample)</p><h3 id="metricCpuCurrent">-</h3><p class="metric-subtitle" id="metricCpuAverage">-</p></section>
+            <section class="metric-card"><p class="metric-title">Memory Usage</p><h3 id="metricMemoryUsage">-</h3><p class="metric-subtitle" id="metricMemoryUsed">-</p></section>
+            <section class="metric-card"><p class="metric-title">Load Avg (1/5/15)</p><h3 id="metricLoad">-</h3><p class="metric-subtitle" id="metricLoadCores">-</p></section>
+            <section class="metric-card"><p class="metric-title">Disk I/O</p><h3 id="metricDiskIo">-</h3><p class="metric-subtitle" id="metricDiskIoSub">-</p></section>
+            <section class="metric-card"><p class="metric-title">Network</p><h3 id="metricNetwork">-</h3><p class="metric-subtitle" id="metricNetworkSub">-</p></section>
+            <section class="metric-card"><p class="metric-title">Hardware</p><h3 id="metricHardware">-</h3><p class="metric-subtitle" id="metricHardwareSub">-</p></section>
+            <section class="metric-card"><p class="metric-title">Uptime</p><h3 id="metricUptime">-</h3><p class="metric-subtitle" id="metricBoot">-</p></section>
+            <section class="metric-card"><p class="metric-title">Summary Top Alert</p><h3 id="metricTopAlert">-</h3><p class="metric-subtitle" id="metricTopAlertSub">-</p></section>
+        </section>
+
+        <section class="chart-grid chart-grid-wide">
+            <article class="panel chart-panel">
+                <h2>CPU and Memory Dynamics</h2>
+                <div class="canvas-wrap"><canvas id="cpuMemoryChart"></canvas></div>
+            </article>
+
+            <article class="panel chart-panel">
+                <h2>Disk Utilization by Volume</h2>
+                <div class="canvas-wrap"><canvas id="diskUsageChart"></canvas></div>
+            </article>
+        </section>
+
+        <section class="chart-grid">
+            <article class="panel chart-panel">
+                <h2>Network Throughput and Connections</h2>
+                <div class="canvas-wrap"><canvas id="networkChart"></canvas></div>
+            </article>
+
+            <article class="panel chart-panel">
+                <h2>Disk I/O Trend</h2>
+                <div class="canvas-wrap"><canvas id="diskIoChart"></canvas></div>
+            </article>
+        </section>
+
+        <section class="chart-grid">
+            <article class="panel chart-panel">
+                <h2>Load Average Trend</h2>
+                <div class="canvas-wrap"><canvas id="loadChart"></canvas></div>
+            </article>
+
+            <article class="panel chart-panel">
+                <h2>Disk Forecast</h2>
+                <table>
+                    <thead><tr><th>Volume</th><th>Growth / day (GB)</th><th>Days to full</th></tr></thead>
+                    <tbody id="diskForecastTable"></tbody>
+                </table>
+            </article>
+        </section>
+
+        <section class="panel">
+            <h2>Recent Sample History (minute & second precision)</h2>
+            <table>
+                <thead><tr><th>Sample Time</th><th>CPU %</th><th>Memory %</th><th>Load 1m</th><th>In Mbps</th></tr></thead>
+                <tbody id="recentSamplesTable"></tbody>
+            </table>
+        </section>
+
+        <section class="table-grid">
+            <article class="panel">
+                <h2>Top Processes</h2>
+                <table>
+                    <thead><tr><th>Process</th><th>CPU %</th><th>Memory MB</th><th>Memory %</th><th>Threads</th><th>Status</th></tr></thead>
+                    <tbody id="processTable"></tbody>
+                </table>
+            </article>
+
+            <article class="panel">
+                <h2>Critical Services</h2>
+                <table>
+                    <thead><tr><th>Service</th><th>Status</th><th>Start Mode</th></tr></thead>
+                    <tbody id="servicesTable"></tbody>
+                </table>
+            </article>
+        </section>
+
+        <section class="table-grid">
+            <article class="panel">
+                <h2>Active Alerts</h2>
+                <table>
+                    <thead><tr><th>Severity</th><th>Alert</th><th>Duration</th><th>Owner</th><th>Ack</th><th>Last Seen</th><th>Action</th></tr></thead>
+                    <tbody id="alertsTable"></tbody>
+                </table>
+            </article>
+
+            <article class="panel">
+                <h2>Event Timeline</h2>
+                <table>
+                    <thead><tr><th>Time</th><th>Type</th><th>Phase</th><th>Message</th></tr></thead>
+                    <tbody id="timelineTable"></tbody>
+                </table>
+            </article>
+        </section>
+
+        <section class="table-grid">
+            <article class="panel">
+                <h2>Largest Files</h2>
+                <table>
+                    <thead><tr><th>File</th><th>Size MB</th><th>Modified</th></tr></thead>
+                    <tbody id="filesTable"></tbody>
+                </table>
+            </article>
+
+            <article class="panel">
+                <h2>Folder Footprint</h2>
+                <table>
+                    <thead><tr><th>Folder</th><th>Size GB</th><th>Files</th><th>Large</th></tr></thead>
+                    <tbody id="foldersTable"></tbody>
+                </table>
+            </article>
+        </section>
+
+        <section class="table-grid">
+            <article class="panel">
+                <h2>Resolved Alerts</h2>
+                <table>
+                    <thead><tr><th>Severity</th><th>Message</th><th>Duration</th><th>Owner</th><th>Resolved At</th></tr></thead>
+                    <tbody id="resolvedAlertsTable"></tbody>
+                </table>
+            </article>
+        </section>
+    </section>
+</main>

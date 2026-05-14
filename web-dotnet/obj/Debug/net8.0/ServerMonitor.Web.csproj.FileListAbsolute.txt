@@ -1,0 +1,94 @@
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\appsettings.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.staticwebassets.runtime.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.exe
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.deps.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.runtimeconfig.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.pdb
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.AssemblyInfoInputs.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.AssemblyInfo.cs
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.csproj.CoreCompileInputs.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.RazorAssemblyInfo.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.RazorAssemblyInfo.cs
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.build.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.development.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets\msbuild.ServerMonitor.Web.Microsoft.AspNetCore.StaticWebAssets.props
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets\msbuild.build.ServerMonitor.Web.props
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ServerMonitor.Web.props
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ServerMonitor.Web.props
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.pack.json
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\scopedcss\bundle\ServerMonitor.Web.styles.css
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\refint\ServerMonitor.Web.dll
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.pdb
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.genruntimeconfig.cache
+D:\IT_GUIDE\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ref\ServerMonitor.Web.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\appsettings.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.staticwebassets.runtime.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.staticwebassets.endpoints.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.exe
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.deps.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.runtimeconfig.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\ServerMonitor.Web.pdb
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.AssemblyInfoInputs.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.AssemblyInfo.cs
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.csproj.CoreCompileInputs.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.RazorAssemblyInfo.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.RazorAssemblyInfo.cs
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\scopedcss\bundle\ServerMonitor.Web.styles.css
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.build.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.development.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\swae.build.ex.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\refint\ServerMonitor.Web.dll
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.pdb
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.genruntimeconfig.cache
+D:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\obj\Debug\net8.0\ref\ServerMonitor.Web.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\publish\web.config
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\publish\appsettings.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\publish\ServerMonitor.Web.deps.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\publish\ServerMonitor.Web.runtimeconfig.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\bin\Debug\net8.0\publish\ServerMonitor.Web.staticwebassets.endpoints.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\web.config
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\appsettings.Development.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\appsettings.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.staticwebassets.runtime.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.staticwebassets.endpoints.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.exe
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.deps.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.runtimeconfig.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\bin\Debug\net8.0\MiebachSupportToolApp.pdb
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.AssemblyInfoInputs.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.AssemblyInfo.cs
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.csproj.CoreCompileInputs.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\MiebachSupportToolApp.MvcApplicationPartsAssemblyInfo.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.RazorAssemblyInfo.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.RazorAssemblyInfo.cs
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\scopedcss\bundle\MiebachSupportToolApp.styles.css
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\staticwebassets.build.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\staticwebassets.development.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\swae.build.ex.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\MiebachSupportToolApp.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\refint\MiebachSupportToolApp.dll
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\MiebachSupportToolApp.pdb
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ServerMonitor.Web.genruntimeconfig.cache
+D:\OneDrive - Miebach\Desktop\MiebachSupportTool\web-dotnet\obj\Debug\net8.0\ref\MiebachSupportToolApp.dll

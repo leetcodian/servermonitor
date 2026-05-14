@@ -1,0 +1,6 @@
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\publish\ServerMonitor.Web.exe
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\publish\appsettings.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\publish\ServerMonitor.Web.dll
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\publish\ServerMonitor.Web.deps.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\publish\ServerMonitor.Web.runtimeconfig.json
+d:\OneDrive - Miebach\Desktop\TRMNL\TRMNL\server-report\web-dotnet\publish\ServerMonitor.Web.pdb
